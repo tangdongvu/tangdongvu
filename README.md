@@ -1,16 +1,19 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**tangdongvu/tangdongvu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://tangdongvu.github.io/logo.jpg" width="140" alt="Chú cáo shiba, linh vật Tăng Động Vũ">
 
-Here are some ideas to get you started:
+# Tăng Động Vũ
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Thợ Đụng xài thử công cụ AI làm video, làm hình.**
+
+DoD = Do or Die = Đổi Thay hay Đào Thải
+
+[Web chính](https://tangdongvu.com) · [Trang hồ sơ](https://tangdongvu.github.io) · [YouTube](https://www.youtube.com/@tangdongvu) · [TikTok](https://www.tiktok.com/@tangdongvu) · [Facebook](https://www.facebook.com/tangdongvu) · [Instagram](https://www.instagram.com/tangdongvu) · [Pinterest](https://www.pinterest.com/tangdongvu)
+
+</div>
+
+---
+
+Mình test các mô hình video, ảnh AI đang hot (Seedance 2.5, Seedance 2.5 Flash...) rồi kể thiệt thà chỗ hay chỗ dở.
+
+> Coi chừng mạo danh: chỉ các kênh ở trên là của Động Vũ. Mình hổng nhắn trước để xin tiền, mật khẩu hay mã OTP.
